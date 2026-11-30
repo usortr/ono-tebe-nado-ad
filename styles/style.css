@@ -1,10 +1,22 @@
 html {
-  background-color: azure;
+  background-color: rgb(0, 0, 0);
 }
 body {
   background-color: white;
 }
 /* всё выше удалить перед сдачей */
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
+
+p,
+a,
+li {
+  font-weight: 400;
+}
 
 /* HEADER 
 ----------------------------------------------------------------------------------------
@@ -28,45 +40,35 @@ body {
   display: flex;
   justify-content: space-between;
   list-style: circle; /* маркеры-кружочки */
+
+  font-size: 18px;
+  line-height: 100%;
+
+  text-underline-offset: 4px;
 }
 
 .header__links-list-item_no-bullit {
   list-style: none;
 }
 
-::marker {
-    margin: auto;
-}
-
 .header__link {
-  text-transform: lowercase;
-
-  font-weight: 400;
-  font-style: normal;
-  font-size: 18px;
-  line-height: 100%;
-  letter-spacing: 0%;
-
-  text-decoration-thickness: 0.08em;
+  text-decoration: underline 1px;
 }
 
 .header__link_active {
   text-decoration: none;
 }
 
-.header__logo {
-  /* или display: inline-block; */
+.header__logo-image {
   width: 148px;
-  height: auto;
+  height: 105px;
 }
 
 .header__address {
   width: 240px;
   height: 98px;
-  margin-left: auto;
-  opacity: 1;
+  justify-self: end;
 
-  font-weight: 400;
   font-style: normal;
   font-size: 18px;
   line-height: 24.3px;
