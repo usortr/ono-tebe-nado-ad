@@ -1,1 +1,93 @@
-/* место для вашего кода */
+html {
+  background-color: azure;
+}
+body {
+  background-color: white;
+}
+/* всё выше удалить перед сдачей */
+
+/* HEADER 
+----------------------------------------------------------------------------------------
+*/
+.header {
+  display: grid;
+  grid-template-columns: 1fr min-content 1fr;
+  align-items: center;
+  height: 293px;
+  padding: 50px;
+}
+
+.header__menu {
+  width: 370px;
+  height: 22px;
+
+  margin-right: auto;
+}
+
+.header__links-list {
+  display: flex;
+  justify-content: space-between;
+  list-style: circle; /* маркеры-кружочки */
+}
+
+.header__links-list-item_no-bullit {
+  list-style: none;
+}
+
+::marker {
+    margin: auto;
+}
+
+.header__link {
+  text-transform: lowercase;
+
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+  text-decoration-thickness: 0.08em;
+}
+
+.header__link_active {
+  text-decoration: none;
+}
+
+.header__logo {
+  /* или display: inline-block; */
+  width: 148px;
+  height: auto;
+}
+
+.header__address {
+  width: 240px;
+  height: 98px;
+  margin-left: auto;
+  opacity: 1;
+
+  font-weight: 400;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 24.3px;
+  letter-spacing: 0%;
+}
+
+.address__link {
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+
+/* MAIN 
+----------------------------------------------------------------------------------------
+*/
+
+/* cover ------------------------ */
+
+/* lots ------------------------ */
+
+/* about ------------------------ */
+
+/* FOOTER 
+----------------------------------------------------------------------------------------
+*/
