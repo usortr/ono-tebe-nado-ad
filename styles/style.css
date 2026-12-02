@@ -16,6 +16,7 @@ p,
 a,
 li {
   font-weight: 400;
+  text-decoration: none;
 }
 
 /* HEADER 
@@ -85,9 +86,187 @@ li {
 */
 
 /* cover ------------------------ */
+.cover {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("../images/cover.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 
+  width: 1100px;
+  min-height: 757px;
+}
+
+/* не влияет можно удалить 
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(0, 0, 0, 0.6);
+}
+ ---------------------------*/
+
+.cover__title {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  width: 1000px;
+  height: 550px;
+  margin: 0px 50px 0px;
+  padding-top: 165px;
+}
+
+.aligned-text {
+  display: inline-block;
+  height: min-content;
+  width: min-content;
+
+  z-index: 1;
+
+  font-size: 100px;
+  line-height: 114.99999999999999%;
+  letter-spacing: 30%;
+  text-transform: uppercase;
+  color:white;
+}
+
+.aligned-text_left {
+  align-self: flex-start;
+}
+
+.aligned-text_center {
+  align-self: center;
+}
+
+.aligned-text_right {
+  align-self: flex-end;
+}
+
+.description {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+
+  margin: 106px 50px auto;
+
+  min-height: min-content;
+
+  font-family: "Raleway";
+  font-style: normal;
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  word-spacing: 90%;
+  text-transform: uppercase;
+}
+
+.description__text {
+  z-index: 1;
+
+  color: white;
+}
+
+.bet-button {
+  z-index: 1;
+  width: 256px;
+
+  text-transform: uppercase;
+
+  color: white;
+  background-color: rgb(0, 0, 0, 0);
+  border: 1px solid #fff;
+}
 /* lots ------------------------ */
 
+.lots {
+  height: 723px;
+  margin: 180px 24px 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.lots__heading {
+  padding-left: 40px;
+
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+
+.lots__card-list {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+}
+
+.lots__card-list-item {
+  width: 334px;
+  height: 596px;
+}
+
+.card {
+  width: 100%;
+  height: 100%;
+
+  padding: 48px 40px;
+
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: auto 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card_type_film {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("../images/card-lot-01.jpg");
+}
+
+.card_type_book {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("../images/card-lot-02.jpg");
+}
+
+.card_type_picture {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("../images/card-lot-03.jpg");
+}
+
+.card__title, .card__text {
+  color: #fff;
+}
+
+.card__title {
+  font-size: 22px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-underline-offset: 18%;
+}
+
+.card__text {
+  font-style: normal;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0%;
+}
+
+.lots__look-more-link {
+  padding-left: 40px;
+
+  font-style: normal;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: lowercase;
+
+  text-decoration: underline;
+  text-decoration-color: black;
+  text-underline-offset: 25%;
+  text-decoration-thickness: 5%;
+}
 /* about ------------------------ */
 
 /* FOOTER 
